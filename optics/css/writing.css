@@ -107,3 +107,34 @@
   .wr-vt [role=tab][aria-selected="true"]{border-bottom-color:var(--ui)}
 }
 .doc h3.wr-sub{font-family:var(--sans);font-size:17px;font-weight:650;margin:30px 0 8px;padding:0;border:0}
+/* 연재 목차 — 글 맨 위 */
+.wr-series{margin:0 0 28px;padding:14px 18px 6px;background:var(--panel);border:1px solid var(--rule);border-radius:6px}
+.wr-series > p{margin:0 0 10px;font-size:13px;color:var(--muted)}
+.wr-series > p b{color:var(--ink)}
+.wr-series ol{list-style:none;margin:0;padding:0}
+.wr-series li{display:grid;grid-template-columns:44px 1fr;gap:2px 10px;padding:10px 0;border-top:1px solid var(--rule);font-size:14px;line-height:1.6}
+.wr-series li .n{font-family:var(--mono);font-size:12px;color:var(--faint);padding-top:2px}
+.wr-series li .t{font-weight:600;color:var(--ink)}
+.wr-series li .d{grid-column:2;color:var(--muted);font-size:13.5px}
+.wr-series li.on .n{color:var(--ui)}
+.wr-series li.on .t::after{content:"지금 읽는 글";margin-left:8px;padding:1px 7px;border-radius:9px;background:var(--probetint);color:var(--probefg);font-size:11.5px;font-weight:500}
+.wr-series li a.t{text-decoration:none}
+.wr-series li a.t:hover{color:var(--ui)}
+/* 카드 묶음 — 장비·시뮬레이션 안내 */
+.wr-inst{margin:0 0 30px}
+.wr-inst > h3{font-size:16px;margin:0 0 6px}
+.wr-inst > p{font-size:14.5px;margin:0 0 10px}
+.wr-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin:0 0 12px}
+.wr-kv div{background:var(--grid);border-radius:6px;padding:8px 12px;font-size:13.5px;line-height:1.55}
+.wr-kv b{display:block;font-size:11.5px;font-weight:600;color:var(--muted);letter-spacing:.03em;margin-bottom:2px}
+.wr-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.wr-card{background:var(--panel);border:1px solid var(--rule);border-left:3px solid var(--ui);border-radius:6px;padding:12px 14px;font-size:13.5px;line-height:1.6}
+.wr-card h4{margin:0 0 4px;font-size:14.5px}
+.wr-card .tag{font-family:var(--mono);font-size:11.5px;color:var(--probefg);background:var(--probetint);border-radius:9px;padding:1px 7px;margin-right:4px}
+.wr-card p{margin:6px 0 0;font-size:13.5px}
+.wr-card p b{color:var(--muted);font-weight:600;font-size:12px;margin-right:4px}
+.wr-point{margin:0 0 6px;font-size:14.5px;font-weight:600;color:var(--ink);line-height:1.55}
+.wr-mini{margin:0 0 12px;padding:10px 8px 6px;background:var(--panel);border:1px solid var(--rule);border-radius:6px}
+.wr-mini svg{display:block;width:100%;height:auto}
+.wr-kv div.wr-paper{background:var(--probetint)}
+.wr-kv div.wr-paper b{color:var(--probefg)}
