@@ -138,3 +138,10 @@
 .wr-mini svg{display:block;width:100%;height:auto}
 .wr-kv div.wr-paper{background:var(--probetint)}
 .wr-kv div.wr-paper b{color:var(--probefg)}
+/* 글 목록 — 분류 태그 · 잠금 표시 */
+.wr-tag{color:var(--ui);font-family:var(--sans);font-size:14px;font-weight:600;margin-right:.4em;white-space:nowrap}
+.wr-tag::before{content:"["}.wr-tag::after{content:"]"}
+.wr-st{font-family:var(--sans);font-size:12px;font-weight:600;padding:1px 6px;border-radius:3px;margin-right:6px}
+.wr-st.lock{background:var(--panel);color:var(--muted);border:1px solid var(--rule)}
+.wr-st.pub{color:var(--ui);border:1px solid var(--ui)}
+.wr-list li.is-locked h2{color:var(--muted)}

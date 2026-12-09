@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="css/base.css?v=25b88a60">
-<link rel="stylesheet" href="css/writing.css?v=3aee6b0a">
+<link rel="stylesheet" href="css/writing.css?v=23ea460a">
 </head>
 <body data-page="writing" data-root="">
 <div class="app">
@@ -39,25 +39,25 @@
   <p class="meta">글 7편</p>
   <div class="wr-tabs" role="tablist"><button type="button" role="tab" id="tab-basics" aria-controls="basics" data-tab="basics">기초<span class="n"></span></button><button type="button" role="tab" id="tab-sim" aria-controls="sim" data-tab="sim">시뮬레이션<span class="n"></span></button><button type="button" role="tab" id="tab-review" aria-controls="review" data-tab="review">논문 리뷰<span class="n"></span></button><button type="button" role="tab" id="tab-compendium" aria-controls="compendium" data-tab="compendium">단권화<span class="n"></span></button></div>
   <section class="wr-tab" id="basics" aria-labelledby="tab-basics">
-  <p class="wr-cat-d">논문을 읽기 전에 알아야 하는 원리입니다. 읽는 순서대로 놓았습니다.</p>
+  <p class="wr-cat-d">논문을 읽기 전에 알아야 하는 원리입니다. 최근 글이 위에 옵니다.</p>
   <ul class="wr-list">
-    <li data-page="writing-light-index"><a href="writing-light-index.html">
-      <h2>빛은 어떻게 물질의 굴절률을 바꿀까?</h2>
-      <p>센 빛이 굴절률과 흡수를 바꾸는 원리 다섯 가지. 전자구름이 찌그러지는 커 효과, 빛이 데우는 열광학, 빛이 전하를 만드는 캐리어 분산, 흡수할 자리가 차는 포화 흡수, 빛이 공진기를 미는 광역학을 물질 안의 그림으로 보고 한 표로 비교합니다.</p>
-      <p class="meta">2026-11-19 · 기초 › 광 비선형 ①</p>
-    </a></li>
     <li data-page="writing-fiber-tir"><a href="writing-fiber-tir.html">
-      <h2>빛은 어떻게 광섬유에 갇힐까?</h2>
+      <h2><span class="wr-tag">도파관</span>빛은 어떻게 광섬유에 갇힐까?</h2>
       <p>스넬의 법칙에서 출발해 전반사, 개구수(NA), 클래딩이 NA를 일부러 줄이는 이유, 여러 경로가 만드는 모드 분산, 모드가 띄엄띄엄인 이유, 단일 모드 조건 V &lt; 2.405, 그리고 굴절률 3.5의 실리콘 도파관까지.</p>
       <p class="meta">2026-12-09 · 광학 기초 ②</p>
     </a></li>
+    <li data-page="writing-light-index"><a href="writing-light-index.html">
+      <h2><span class="wr-tag">비선형</span>빛은 어떻게 물질의 굴절률을 바꿀까?</h2>
+      <p>센 빛이 굴절률과 흡수를 바꾸는 원리 다섯 가지. 전자구름이 찌그러지는 커 효과, 빛이 데우는 열광학, 빛이 전하를 만드는 캐리어 분산, 흡수할 자리가 차는 포화 흡수, 빛이 공진기를 미는 광역학을 물질 안의 그림으로 보고 한 표로 비교합니다.</p>
+      <p class="meta">2026-11-19 · 기초 › 광 비선형 ①</p>
+    </a></li>
     <li data-page="writing-ising"><a href="writing-ising.html">
-      <h2>최적화 문제가 어떻게 이징 머신이 될까?</h2>
+      <h2><span class="wr-tag">이징 머신</span>최적화 문제가 어떻게 이징 머신이 될까?</h2>
       <p>지도에 이징 머신을 세 번이나 적어 놓고 정작 이징이 무엇인지 몰랐습니다. 자석 모형에서 출발해, 최적화 문제가 왜 그 형태로 번역되는지와 빛의 위상 0·π가 어떻게 스핀이 되는지까지.</p>
       <p class="meta">2026-11-02 · 구조 › 코히런트 이징 머신 · 공간광 이징 머신 · 이징 샘플러</p>
     </a></li>
     <li data-page="writing-matrix-crossbar"><a href="writing-matrix-crossbar.html">
-      <h2>신경망이 어떻게 크로스바로 표현될까?</h2>
+      <h2><span class="wr-tag">행렬 곱</span>신경망이 어떻게 크로스바로 표현될까?</h2>
       <p>마이크로링과 PCM 광회로가 둘 다 격자인 이유에서 출발해, 가중치가 선에 있다는 것부터 크로스바 위의 빛의 경로와 세로줄의 빛이 나뉘는 문제까지.</p>
       <p class="meta">2026-10-28 · 구조 › 마이크로링 가중치 뱅크 · PCM 크로스바</p>
     </a></li>
@@ -68,12 +68,12 @@
   <p class="wr-cat-d">직접 만든 계산 도구와, 그 계산을 믿을 수 있는지 확인한 기록입니다.</p>
   <ul class="wr-list">
     <li data-page="writing-finite-difference"><a href="writing-finite-difference.html">
-      <h2>FDTD란 무엇일까?</h2>
+      <h2><span class="wr-tag">시뮬레이션</span>FDTD란 무엇일까?</h2>
       <p>유한차분법의 원리. 미분의 정의에서 극한만 빼는 데서 출발해, 양옆 점을 쓰면 정확도가 한 단계 오르는 이유, 미분방정식이 연립방정식이 되는 과정, 시간 간격의 상한(CFL), Yee 격자가 반 칸씩 엇갈린 이유, 그리고 안정성과 수치 분산으로 시간 간격을 고르는 법까지.</p>
       <p class="meta">2026-11-15 · 시뮬레이션 › 원리 ①</p>
     </a></li>
     <li data-page="writing-fdtd-designer"><a href="writing-fdtd-designer.html">
-      <h2>FDTD 설계 창 만들기</h2>
+      <h2><span class="wr-tag">시뮬레이션</span>FDTD 설계 창 만들기</h2>
       <p>졸업 후 상용 시뮬레이터 없이, MIT의 오픈소스 FDTD(MEEP) 위에 그리면서 설계하는 창을 만든 과정. 무엇을 할 수 있는지, 그리고 정답지 없이 계산을 어떻게 믿을지.</p>
       <p class="meta">2026-11-07 · 도구 › 시뮬레이션 ①</p>
     </a></li>
